@@ -11,7 +11,7 @@ class PTYProcess(QThread):
 
     def __init__(self, command=None, parent=None):
         super().__init__(parent)
-        self.command = command or [os.environ.get("SHELL", "/bin/bash")]
+        self.command = command or ["/bin/bash"]
         self._process = None
         self.running = False
 
